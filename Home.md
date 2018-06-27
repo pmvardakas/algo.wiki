@@ -1,0 +1,1 @@
+This repository contains solutions to common algorithms in software engineering. The solutions are intended as a preview of coding standards and system complexity.
